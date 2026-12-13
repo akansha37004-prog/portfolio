@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akansha | Backend Developer (PHP, Python, FastAPI, SQL)</title>
+  <meta name="description" content="Akansha is a backend developer and Associate Software Engineer working with PHP, Python, FastAPI, MySQL and RAG. See her experience, projects and resume.">
+  <meta name="keywords" content="Akansha, Backend Developer, Software Engineer, PHP Developer, Python Developer, FastAPI, MySQL, SQL, RAG, FAISS, AJAX, Faridabad, Delhi NCR">
+  <meta name="author" content="Akansha">
+  <meta name="theme-color" content="#09090b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Akansha | Backend Developer">
+  <meta property="og:description" content="Backend developer working with PHP, Python, FastAPI and SQL. Builds production web features and AI-powered retrieval tools.">
+  <meta property="og:url" content="https://akansha37004-prog.github.io/">
+  <meta property="og:image" content="https://akansha37004-prog.github.io/assets/img/chat-1600.jpg">
+  <link rel="canonical" href="https://akansha37004-prog.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Akansha",
+    "jobTitle": "Associate Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "Innobles Smart Technologies Private Limited" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Dronacharya Group of Institutions" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Faridabad", "addressRegion": "Haryana", "addressCountry": "IN" },
+    "email": "mailto:akansha37004@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/akansha-520446256",
+      "https://github.com/akansha37004-prog"
+    ],
+    "knowsAbout": ["PHP", "Python", "FastAPI", "MySQL", "SQL", "JavaScript", "AJAX", "REST APIs", "Retrieval-Augmented Generation", "FAISS", "RBAC"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm17 1.5-9 6.5-9-6.5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M4 19h16"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7m-8 0h8v8"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6 7-11.5a7 7 0 1 0-14 0C5 15 12 21 12 21Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 11h12v10H6zM8.5 11V7.5a3.5 3.5 0 0 1 7 0V11"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 9h11v11H9zM5 15H4V4h11v1"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 3v2M12 19v2M4.6 4.6 6 6M18 18l1.4 1.4M3 12h2M19 12h2M4.6 19.4 6 18M18 6l1.4-1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 13.5A8 8 0 1 1 10.5 4a6.5 6.5 0 0 0 9.5 9.5Z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <div class="nav__brand">
+        <button class="avatar" type="button" aria-haspopup="dialog" aria-label="View Akansha's photo"
+                data-lightbox="assets/img/akansha-portrait.jpg"
+                data-lightbox-alt="Akansha in a navy business suit and glasses, standing outdoors on a college campus"
+                data-lightbox-caption="Akansha · Backend Developer">
+          <img src="assets/img/avatar.jpg" width="160" height="160" alt="" decoding="async">
+          <span class="avatar__status" aria-hidden="true"></span>
+        </button>
+        <a href="#hero" class="nav__id" aria-label="Akansha, Backend Developer. Back to top">
+          <span class="nav__name">Akansha</span>
+          <span class="nav__title">Backend Developer</span>
+        </a>
+      </div>
+      <nav class="nav__menu" aria-label="Primary">
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="nav__mobile-only"><a class="btn btn--primary btn--block" href="assets/Akansha_Resume.pdf" download="Akansha_Resume.pdf"><svg class="icon"><use href="#i-download"/></svg> Download Resume</a></li>
+        </ul>
+        <span class="nav__indicator" aria-hidden="true"></span>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon icon--sun"><use href="#i-sun"/></svg>
+          <svg class="icon icon--moon"><use href="#i-moon"/></svg>
+        </button>
+        <a class="btn btn--primary btn--sm nav__resume" href="assets/Akansha_Resume.pdf" download="Akansha_Resume.pdf">
+          Resume <svg class="icon"><use href="#i-download"/></svg>
+        </a>
+        <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__text">
+            <p class="status reveal"><span class="status__dot"></span> Open to backend developer roles</p>
+            <h1 class="hero__title reveal" id="hero-title">
+              <span class="hero__name">Akansha</span>
+              <span class="hero__role">Backend developer building <em class="serif">reliable</em> APIs and production web apps.</span>
+            </h1>
+            <p class="hero__lead reveal">
+              Associate Software Engineer at <strong>Innobles Smart Technologies</strong>. I ship backend features for live
+              products in <strong>PHP, SQL and AJAX</strong>, and build API services and AI retrieval tools in
+              <strong>Python and FastAPI</strong>.
+            </p>
+            <div class="hero__cta reveal">
+              <a class="btn btn--primary" href="#projects">View Projects <svg class="icon"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn--secondary" href="assets/Akansha_Resume.pdf" download="Akansha_Resume.pdf"><svg class="icon"><use href="#i-download"/></svg> Download Resume</a>
+              <a class="btn btn--link" href="#contact">Contact Me <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+            <ul class="hero__social reveal" aria-label="Profiles">
+              <li><a href="https://github.com/akansha37004-prog" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg><span>GitHub</span></a></li>
+              <li><a href="https://www.linkedin.com/in/akansha-520446256" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a></li>
+              <li><span class="hero__loc"><svg class="icon"><use href="#i-pin"/></svg>Faridabad, Delhi NCR</span></li>
+            </ul>
+          </div>
+
+          <div class="hero__visual reveal">
+            <figure class="terminal" aria-label="A terminal showing an API request that returns Akansha's profile">
+              <div class="terminal__bar" aria-hidden="true">
+                <span class="terminal__dots"><i></i><i></i><i></i></span>
+                <span class="terminal__title">zsh — api</span>
+              </div>
+<pre class="terminal__body" id="terminal"><code><span class="t-line t-cmd"><span class="t-prompt">$</span> <span id="t-typed">curl localhost:8000/developer</span><span class="t-caret"></span></span>
+<span class="t-line t-out"><span class="t-ok">HTTP/1.1 200 OK</span>  <span class="t-dim">application/json</span></span>
+<span class="t-line t-out">{</span>
+<span class="t-line t-out">  <span class="t-key">"name"</span>: <span class="t-str">"Akansha"</span>,</span>
+<span class="t-line t-out">  <span class="t-key">"role"</span>: <span class="t-str">"Associate Software Engineer"</span>,</span>
+<span class="t-line t-out">  <span class="t-key">"experience"</span>: <span class="t-str">"1+ yr in production"</span>,</span>
+<span class="t-line t-out">  <span class="t-key">"stack"</span>: [<span class="t-str">"PHP"</span>, <span class="t-str">"Python"</span>, <span class="t-str">"FastAPI"</span>, <span class="t-str">"MySQL"</span>],</span>
+<span class="t-line t-out">  <span class="t-key">"building"</span>: <span class="t-str">"RAG &amp; retrieval systems"</span>,</span>
+<span class="t-line t-out">  <span class="t-key">"open_to_work"</span>: <span class="t-bool">true</span></span>
+<span class="t-line t-out">}</span></code></pre>
+            </figure>
+          </div>
+        </div>
+
+        <dl class="stats reveal">
+          <div class="stat"><dt>Industry experience</dt><dd><span data-count="1">1</span>+ yr</dd></div>
+          <div class="stat"><dt>Intern to full-time</dt><dd>6 mo</dd></div>
+          <div class="stat"><dt>Tests in SiteMind AI</dt><dd><span data-count="23">23</span></dd></div>
+          <div class="stat"><dt>B.Tech CSE score</dt><dd><span data-count="80">80</span>%</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">01 <span>About</span></p>
+          <h2 id="about-title">Production experience, plus a <em class="serif">curious</em> side for AI.</h2>
+        </header>
+        <div class="about">
+          <div class="about__text reveal">
+            <p class="about__lead">
+              I'm a Computer Science graduate who joined Innobles Smart Technologies as a backend intern in August 2025
+              and became a full-time <strong>Associate Software Engineer</strong> in February 2026.
+            </p>
+            <p>
+              My day-to-day is <strong>live production applications</strong>: I build backend modules in PHP, write and
+              tune SQL queries, and add dynamic features with AJAX across several projects at once.
+            </p>
+            <p>
+              Outside work I build in <strong>Python and FastAPI</strong>. <a href="#p-sitemind">SiteMind AI</a> is a hybrid-search
+              RAG chatbot with conversation memory, citations, streamed answers and 23 automated tests. I'm also building
+              SharePlate, a role-based platform that connects food donors with NGOs.
+            </p>
+            <p>
+              I care about readable code, correct data, and features that hold up in production. I'm looking for a
+              <strong>backend or software engineering role</strong> where I can take on larger systems.
+            </p>
+          </div>
+          <aside class="facts reveal" aria-label="Quick facts">
+            <dl>
+              <div><dt>Role</dt><dd>Associate Software Engineer</dd></div>
+              <div><dt>Company</dt><dd>Innobles Smart Technologies</dd></div>
+              <div><dt>Core stack</dt><dd>PHP, Python, FastAPI, MySQL</dd></div>
+              <div><dt>Education</dt><dd>B.Tech CSE, 2025</dd></div>
+              <div><dt>Location</dt><dd>Faridabad, Delhi NCR</dd></div>
+              <div><dt>Languages</dt><dd>English, Hindi</dd></div>
+            </dl>
+            <a class="facts__cta" href="assets/Akansha_Resume.pdf" download="Akansha_Resume.pdf">
+              <span><strong>Resume</strong><small>PDF · 2 pages</small></span>
+              <svg class="icon"><use href="#i-download"/></svg>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">02 <span>Skills</span></p>
+          <h2 id="skills-title">The tools I use, and <em class="serif">where</em> I've used them.</h2>
+        </header>
+
+        <ul class="core reveal" aria-label="Core stack">
+          <li class="core__item"><span class="core__mark">php</span><span class="core__name">PHP</span><span class="core__use">Daily at work</span></li>
+          <li class="core__item"><span class="core__mark">py</span><span class="core__name">Python</span><span class="core__use">Work &amp; projects</span></li>
+          <li class="core__item"><span class="core__mark">api</span><span class="core__name">FastAPI</span><span class="core__use">SiteMind, SharePlate</span></li>
+          <li class="core__item"><span class="core__mark">sql</span><span class="core__name">MySQL / SQL</span><span class="core__use">Work &amp; SharePlate</span></li>
+          <li class="core__item"><span class="core__mark">js</span><span class="core__name">JavaScript / AJAX</span><span class="core__use">Daily at work</span></li>
+          <li class="core__item"><span class="core__mark">rag</span><span class="core__name">RAG &amp; FAISS</span><span class="core__use">SiteMind AI</span></li>
+        </ul>
+
+        <div class="skill-groups">
+          <div class="skill-group reveal">
+            <h3>Backend &amp; APIs</h3>
+            <ul><li>REST API design</li><li>FastAPI · Pydantic · Uvicorn</li><li>PHP</li><li>Server-Sent Events</li><li>Role-based access control</li><li>AJAX · jQuery</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Data</h3>
+            <ul><li>MySQL</li><li>SQLite</li><li>SQL query optimization</li><li>Data modeling</li><li>DBMS fundamentals</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>AI &amp; Retrieval</h3>
+            <ul><li>Retrieval-Augmented Generation</li><li>FAISS vector search</li><li>BM25 keyword search</li><li>Sentence-Transformers</li><li>Prompt engineering · Groq API</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Tools &amp; Practice</h3>
+            <ul><li>Git &amp; GitHub</li><li>Unit testing (unittest)</li><li>Requests · BeautifulSoup4</li><li>VS Code · PyCharm · Jupyter</li><li>XAMPP · WAMP</li><li>OOP · HTML · CSS</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">03 <span>Experience</span></p>
+          <h2 id="experience-title">Where I've <em class="serif">shipped</em> code.</h2>
+        </header>
+
+        <div class="jobs">
+          <article class="job reveal">
+            <div class="job__side">
+              <span class="job__logo" aria-hidden="true">IS</span>
+              <div>
+                <h3 class="job__company">Innobles Smart Technologies</h3>
+                <p class="job__period">Aug 2025 – Present</p>
+              </div>
+            </div>
+            <div class="job__roles">
+              <div class="role">
+                <div class="role__head">
+                  <h4>Associate Software Engineer</h4>
+                  <p class="role__date"><span class="pill pill--live">Current</span> Feb 2026 – Present</p>
+                </div>
+                <ul class="role__list">
+                  <li>Develop and maintain backend features and modules for <strong>live production web applications</strong> using PHP, SQL, JavaScript/AJAX, HTML and CSS.</li>
+                  <li>Write and optimize <strong>SQL queries</strong> and server-side logic to improve application performance and data reliability.</li>
+                  <li>Build <strong>Python</strong> solutions with SQL database integration alongside the core PHP stack.</li>
+                  <li>Work with cross-functional teams to design, test and deploy features on schedule across several concurrent projects.</li>
+                  <li>Ship new features and fix production bugs while keeping the codebase maintainable.</li>
+                </ul>
+                <p class="role__stack">PHP · MySQL · AJAX · JavaScript · Python</p>
+              </div>
+              <div class="role role--prev">
+                <p class="role__promo"><svg class="icon"><use href="#i-arrow-ur"/></svg> Promoted to full-time after a 6-month internship</p>
+                <div class="role__head">
+                  <h4>Backend Developer Intern</h4>
+                  <p class="role__date">Aug 2025 – Jan 2026</p>
+                </div>
+                <ul class="role__list">
+                  <li>Built and maintained backend modules in <strong>PHP and SQL</strong>, using AJAX for dynamic, real-time page updates.</li>
+                  <li>Delivered features and bug fixes across several ongoing projects under senior engineers' mentorship.</li>
+                </ul>
+                <p class="role__stack">PHP · SQL · AJAX · HTML/CSS</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job__side">
+              <span class="job__logo" aria-hidden="true">DR</span>
+              <div>
+                <h3 class="job__company">CFEES, DRDO</h3>
+                <p class="job__period">Aug 2024 – Sep 2024</p>
+                <p class="job__sub">Ministry of Defence</p>
+              </div>
+            </div>
+            <div class="job__roles">
+              <div class="role">
+                <div class="role__head">
+                  <h4>Full Stack Web Developer Intern</h4>
+                  <p class="role__date">Internship</p>
+                </div>
+                <ul class="role__list">
+                  <li>Developed a <strong>complaint management system</strong> in PHP, SQL, HTML and CSS for the Centre for Fire, Explosive and Environment Safety, a DRDO defence research lab.</li>
+                  <li>Designed the workflow for complaint submission, resolution tracking and administrative oversight across three user roles.</li>
+                </ul>
+                <p class="role__stack">PHP · SQL · HTML/CSS</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">04 <span>Projects</span></p>
+          <h2 id="projects-title">Things I've <em class="serif">designed</em> and built.</h2>
+        </header>
+
+        <!-- Featured: SiteMind AI -->
+        <article class="feature reveal" id="p-sitemind" aria-labelledby="p-sitemind-title">
+          <div class="feature__info">
+            <div class="labels">
+              <span class="pill pill--accent">Featured</span>
+              <span class="pill">Solo project</span>
+              <span class="pill">Open source</span>
+            </div>
+            <h3 class="feature__title" id="p-sitemind-title">SiteMind AI</h3>
+            <p class="feature__tagline">Chat with any website: a hybrid-search RAG chatbot with memory and citations.</p>
+            <p class="feature__desc">
+              Paste a URL and ask in English, Hindi or Hinglish. SiteMind AI crawls the site, indexes it, and answers using
+              <strong>only that site's content</strong>, with a citation for every fact.
+            </p>
+            <ul class="metrics" aria-label="Highlights">
+              <li><strong>FAISS + BM25</strong><span>hybrid retrieval</span></li>
+              <li><strong>~2–3 s</strong><span>until chat is ready</span></li>
+              <li><strong>23</strong><span>automated tests</span></li>
+            </ul>
+            <div class="feature__actions">
+              <a class="btn btn--primary btn--sm" href="https://github.com/akansha37004-prog/sitemind-ai" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg> View source</a>
+              <a class="btn btn--link btn--sm" href="https://github.com/akansha37004-prog/sitemind-ai#readme" target="_blank" rel="noopener noreferrer">Read the docs <svg class="icon"><use href="#i-arrow-ur"/></svg></a>
+            </div>
+          </div>
+
+          <div class="feature__media">
+            <div class="gallery" data-gallery>
+              <div class="gallery__tabs" role="tablist" aria-label="SiteMind AI screenshots">
+                <button role="tab" id="tab-chat" aria-selected="true" aria-controls="gallery-panel" data-img="chat" data-alt="SiteMind AI answering questions about a jobs website, with numbered citations and a Hinglish follow-up answered from memory">Chat &amp; memory</button>
+                <button role="tab" id="tab-sources" aria-selected="false" aria-controls="gallery-panel" data-img="sources" data-alt="SiteMind AI sources panel showing the exact passage behind a citation">Citations</button>
+                <button role="tab" id="tab-welcome" aria-selected="false" aria-controls="gallery-panel" data-img="welcome" data-alt="SiteMind AI welcome screen with suggested questions for an added website">Welcome</button>
+              </div>
+              <div class="gallery__frame" id="gallery-panel" role="tabpanel" aria-labelledby="tab-chat">
+                <button class="gallery__open" type="button" aria-label="View screenshot full size">
+                  <img class="gallery__img" src="assets/img/chat-960.jpg"
+                       srcset="assets/img/chat-960.jpg 960w, assets/img/chat-1600.jpg 1600w"
+                       sizes="(max-width: 1000px) 92vw, 640px"
+                       width="1600" height="1000" loading="lazy" decoding="async"
+                       alt="SiteMind AI answering questions about a jobs website, with numbered citations and a Hinglish follow-up answered from memory">
+                  <span class="gallery__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature__details">
+            <div>
+              <h4 class="mini-title">Key features</h4>
+              <ul class="checks">
+                <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Hybrid retrieval:</strong> FAISS semantic search plus a custom BM25 scorer, combined with Reciprocal Rank Fusion so exact names, dates and numbers are found reliably.</span></li>
+                <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Conversation memory:</strong> sessions stored in SQLite. Follow-ups are rewritten into standalone queries, and older turns are condensed into a rolling summary.</span></li>
+                <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Progressive ingestion:</strong> chat opens once the first page is indexed, while a crawler that respects robots.txt reads the rest in the background.</span></li>
+                <li><svg class="icon"><use href="#i-check"/></svg><span><strong>On-demand pages:</strong> pages that haven't been crawled yet are fetched live when a question needs them, then added to the index.</span></li>
+                <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Streaming REST API:</strong> FastAPI endpoints validated with Pydantic, with answers streamed token by token over Server-Sent Events.</span></li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="mini-title">My role</h4>
+              <ul class="role__list">
+                <li>Designed and built the whole system on my own: crawler, chunking, embeddings, vector store, LLM orchestration, REST API, frontend and tests.</li>
+                <li>Kept the codebase modular, with separate routers, services and models, and all settings in one config file read from <code>.env</code>, so API keys never go into git.</li>
+                <li>Wrote 23 tests with unittest and FastAPI's TestClient. The crawler and LLM are mocked; embeddings, FAISS, BM25, SQLite and the API run for real.</li>
+              </ul>
+              <p class="stack-line">Python · FastAPI · Pydantic · FAISS · BM25 · Sentence-Transformers · Groq · SQLite · BeautifulSoup · SSE · JavaScript</p>
+            </div>
+          </div>
+        </article>
+
+        <div class="projects">
+          <!-- SharePlate -->
+          <article class="project reveal" aria-labelledby="p-shareplate-title">
+            <div class="project__visual" role="img" aria-label="SharePlate listing lifecycle: Listed, then Reserved, then Collected, with Donor, NGO and Admin roles">
+              <div class="lifecycle">
+                <span class="lifecycle__step">Listed</span>
+                <span class="lifecycle__line" aria-hidden="true"></span>
+                <span class="lifecycle__step">Reserved</span>
+                <span class="lifecycle__line" aria-hidden="true"></span>
+                <span class="lifecycle__step lifecycle__step--done"><svg class="icon"><use href="#i-check"/></svg> Collected</span>
+              </div>
+              <div class="actors"><span>Donor</span><span>NGO</span><span>Admin</span></div>
+            </div>
+            <div class="project__body">
+              <div class="labels">
+                <span class="pill pill--warn">In progress</span>
+                <span class="pill"><svg class="icon icon--xs"><use href="#i-lock"/></svg> Private repo</span>
+              </div>
+              <h3 class="project__title" id="p-shareplate-title">SharePlate</h3>
+              <p class="project__tagline">Food redistribution platform</p>
+              <p class="project__desc">Connects food donors (restaurants, hostels and event organizers) with NGOs, so surplus food reaches people instead of going to waste.</p>
+              <ul class="checks checks--compact">
+                <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Role-based access</strong> for Donors, NGOs and Admins, with admin approval of new accounts and automated email notifications.</span></li>
+                <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Listing lifecycle</strong> with cancellation rules and auto-expiry of uncollected listings.</span></li>
+                <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Admin dashboard</strong> for monitoring, manual overrides, account suspension and impact reports (food saved, success rates, monthly trends).</span></li>
+              </ul>
+              <p class="project__role"><strong>My role:</strong> built the FastAPI and MySQL backend, the Donor/NGO/Admin roles and approval flow, the listing lifecycle, and the admin dashboard and reports.</p>
+              <div class="project__foot">
+                <p class="stack-line">Python · FastAPI · MySQL · JavaScript · HTML/CSS</p>
+                <a class="btn btn--secondary btn--sm" href="mailto:akansha37004@gmail.com?subject=Source%20code%20request%3A%20SharePlate"><svg class="icon"><use href="#i-lock"/></svg> Request source code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Complaint Management System -->
+          <article class="project reveal" aria-labelledby="p-cms-title">
+            <div class="project__visual project__visual--alt" role="img" aria-label="Three user tiers: Super IT Admin monitors, IT Admin resolves, Employee submits">
+              <div class="tiers">
+                <div class="tier"><span>Super IT Admin</span><small>monitors</small></div>
+                <div class="tier"><span>IT Admin</span><small>resolves</small></div>
+                <div class="tier"><span>Employee</span><small>submits</small></div>
+              </div>
+            </div>
+            <div class="project__body">
+              <div class="labels">
+                <span class="pill">Internship project</span>
+                <span class="pill">DRDO · CFEES</span>
+              </div>
+              <h3 class="project__title" id="p-cms-title">Complaint Management System</h3>
+              <p class="project__tagline">Internal workflow tool for a defence research lab</p>
+              <p class="project__desc">A three-tier complaint system that gives every complaint a clear path from submission through resolution and review.</p>
+              <ul class="checks checks--compact">
+                <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Three roles:</strong> employees submit complaints, IT Admins resolve them and collect feedback, and Super IT Admins monitor overall activity.</span></li>
+                <li><svg class="icon"><use href="#i-check"/></svg><span><strong>Real-time status updates</strong> and built-in feedback, so every complaint is tracked until it's resolved.</span></li>
+              </ul>
+              <p class="project__role"><strong>My role:</strong> developed the application end to end in PHP and SQL, including the database design, role workflows and UI.</p>
+              <div class="project__foot">
+                <p class="stack-line">PHP · SQL · HTML · CSS</p>
+                <p class="project__note">Built for an internal government network, so the code can't be shared.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">05 <span>Education</span></p>
+          <h2 id="education-title">Education &amp; <em class="serif">credentials</em>.</h2>
+        </header>
+
+        <div class="edu">
+          <div class="edu__col reveal">
+            <h3 class="mini-title">Education</h3>
+            <ul class="rows">
+              <li class="row">
+                <div><p class="row__title">B.Tech, Computer Science Engineering</p><p class="row__sub">Dronacharya Group of Institutions</p></div>
+                <div class="row__meta"><span class="row__score">80%</span><span>2021 – 2025</span></div>
+              </li>
+              <li class="row">
+                <div><p class="row__title">Class XII, CBSE</p><p class="row__sub">Vidya Mandir Public School</p></div>
+                <div class="row__meta"><span class="row__score">90%</span><span>2020 – 2021</span></div>
+              </li>
+              <li class="row">
+                <div><p class="row__title">Class X, CBSE</p><p class="row__sub">Vidya Mandir Public School</p></div>
+                <div class="row__meta"><span class="row__score">80.8%</span><span>2018 – 2019</span></div>
+              </li>
+            </ul>
+          </div>
+          <div class="edu__col reveal">
+            <h3 class="mini-title" id="certifications">Certifications</h3>
+            <ul class="rows">
+              <li class="row"><div><p class="row__title">Database and SQL</p><p class="row__sub">Infosys Springboard</p></div></li>
+              <li class="row"><div><p class="row__title">HTML</p><p class="row__sub">Great Learning</p></div></li>
+            </ul>
+            <h3 class="mini-title">Activities</h3>
+            <ul class="rows">
+              <li class="row"><div><p class="row__title">Smart India Hackathon</p><p class="row__sub">Made it through the internal selection rounds</p></div></li>
+              <li class="row"><div><p class="row__title">ICOTET-2022 volunteer</p><p class="row__sub">Conference held at Dronacharya Group of Institutions</p></div><div class="row__meta"><span>2022</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact reveal">
+          <p class="section__index">06 <span>Contact</span></p>
+          <h2 id="contact-title">Hiring a backend developer? <em class="serif">Let's talk.</em></h2>
+          <p class="contact__lead">I'm open to backend developer and software engineer roles. The quickest way to reach me is email. I'm also on LinkedIn.</p>
+
+          <div class="contact__email">
+            <a href="mailto:akansha37004@gmail.com?subject=Opportunity%20for%20Akansha" class="contact__address">akansha37004@gmail.com</a>
+            <button class="icon-btn" id="copy-email" type="button" data-email="akansha37004@gmail.com" aria-label="Copy email address">
+              <svg class="icon icon--copy"><use href="#i-copy"/></svg>
+              <svg class="icon icon--done"><use href="#i-check"/></svg>
+            </button>
+            <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+
+          <div class="contact__actions">
+            <a class="btn btn--primary" href="mailto:akansha37004@gmail.com?subject=Opportunity%20for%20Akansha"><svg class="icon"><use href="#i-mail"/></svg> Contact Me</a>
+            <a class="btn btn--secondary" href="https://www.linkedin.com/in/akansha-520446256" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-linkedin"/></svg> LinkedIn</a>
+            <a class="btn btn--secondary" href="https://github.com/akansha37004-prog" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg> GitHub</a>
+            <a class="btn btn--secondary" href="assets/Akansha_Resume.pdf" download="Akansha_Resume.pdf"><svg class="icon"><use href="#i-download"/></svg> Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand"><span class="avatar avatar--sm" aria-hidden="true"><img src="assets/img/avatar.jpg" width="160" height="160" alt="" loading="lazy" decoding="async"></span> Akansha · Backend Developer</p>
+      <ul class="footer__links">
+        <li><a href="https://github.com/akansha37004-prog" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/akansha-520446256" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:akansha37004@gmail.com">Email</a></li>
+        <li><a href="#hero">Back to top ↑</a></li>
+      </ul>
+      <p class="footer__copy">© <span id="year">2026</span> Akansha</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
+    <button class="lightbox__close" type="button" aria-label="Close preview">
+      <svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img src="" alt="">
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
