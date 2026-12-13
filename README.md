@@ -34,7 +34,7 @@ python -m http.server 8000
 
 ## Deploy with GitHub Pages
 
-1. Push this folder to a GitHub repository (for example, `akansha37004-prog.github.io` to get the address `https://akansha37004-prog.github.io`).
+1. Push this folder to a GitHub repository. This one is `portfolio`, so the site lives at `https://akansha37004-prog.github.io/portfolio/`.
 2. In the repository, go to **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/ (root)`.
 3. Once it's live, change `og:image` in `index.html` to the full URL of `assets/img/chat.png`, so link previews on LinkedIn and WhatsApp show the image.
 
